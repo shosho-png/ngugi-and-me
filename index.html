@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="An interactive visual presentation">
+
+    <title>My Interactive Presentation</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- GSAP animation libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navigation">
+        <div class="logo">YOUR PROJECT</div>
+        <div class="nav-indicator">SCROLL TO EXPLORE ↓</div>
+    </nav>
+
+    <!-- Section 01: Opening -->
+    <section class="hero section" id="hero">
+
+        <div class="hero-content">
+            <p class="eyebrow">AN INTERACTIVE PRESENTATION / 2026</p>
+
+            <h1>
+                Your Presentation
+                <span>Title Goes Here.</span>
+            </h1>
+
+            <p class="hero-description">
+                A short introduction to your presentation.
+                Set the intellectual and visual direction here.
+            </p>
+
+            <a href="#introduction" class="explore-button">
+                EXPLORE PRESENTATION ↓
+            </a>
+        </div>
+
+        <div class="hero-visual" id="hero-visual">
+            <!-- Decorative visual element -->
+            <div class="orb"></div>
+        </div>
+
+        <div class="hero-footer">
+            <span>YOUR NAME</span>
+            <span>01 — 06</span>
+        </div>
+
+    </section>
+
+
+    <!-- Section 02: Introduction -->
+    <section class="introduction section" id="introduction">
+
+        <div class="section-label">
+            01 / INTRODUCTION
+        </div>
+
+        <div class="intro-content reveal">
+            <h2>
+                Begin with a
+                <em>provocation.</em>
+            </h2>
+
+            <p class="large-text">
+                Introduce the central question, problem,
+                or idea that motivates your presentation.
+            </p>
+
+            <p class="body-text">
+                This is where you establish the context.
+                Introduce your audience to the key concepts
+                and explain why the subject matters.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- Section 03: Main Argument -->
+    <section class="argument section" id="argument">
+
+        <div class="section-label">
+            02 / THE ARGUMENT
+        </div>
+
+        <div class="argument-content reveal">
+            <p class="eyebrow">THE CENTRAL IDEA</p>
+
+            <h2>
+                What happens when
+                <span>we rethink</span>
+                the familiar?
+            </h2>
+
+            <div class="argument-bottom">
+                <p>
+                    Introduce your central argument here.
+                    Develop the relationship between your
+                    key concepts, theoretical framework,
+                    and research question.
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- Section 04: Visual Exploration -->
+    <section class="visual-section section" id="visual">
+
+        <div class="section-label">
+            03 / VISUAL EXPLORATION
+        </div>
+
+        <div class="visual-content reveal">
+            <h2>Ideas in motion.</h2>
+
+            <div class="graphic-container">
+                <div class="graphic-circle circle-one"></div>
+                <div class="graphic-circle circle-two"></div>
+                <div class="graphic-circle circle-three"></div>
+            </div>
+
+            <p>
+                Use this section for a diagram, image,
+                data visualisation, or conceptual model.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- Section 05: Conclusion -->
+    <section class="conclusion section" id="conclusion">
+
+        <div class="section-label">
+            04 / CONCLUSION
+        </div>
+
+        <div class="conclusion-content reveal">
+            <p class="eyebrow">FINAL REFLECTION</p>
+
+            <h2>
+                The conversation
+                <em>continues.</em>
+            </h2>
+
+            <p>
+                Summarise your central contribution
+                and leave your audience with a question.
+            </p>
+
+        </div>
+
+        <footer>
+            <span>THANK YOU</span>
+            <span>2026</span>
+        </footer>
+
+    </section>
+
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+
+</body>
+</html>
